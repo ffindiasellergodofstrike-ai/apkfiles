@@ -1,3 +1,2 @@
 split_asset_pack_install_time.apk filter=lfs diff=lfs merge=lfs -text
-split_config_arm64_v8a.apk filter=lfs diff=lfs merge=lfs -text
 split_config.arm64_v8a.apk filter=lfs diff=lfs merge=lfs -text
